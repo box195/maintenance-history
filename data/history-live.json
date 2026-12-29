@@ -1,1 +1,104 @@
-{"version":1,"updatedAt":null,"records":[]}
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T02:16:14.462Z",
+  "records": [
+    {
+      "source": "notion",
+      "kind": "fault",
+      "date": "2026-12-02",
+      "start": "09:50",
+      "end": "12:38",
+      "place": "중부선",
+      "title": "중부선 기점방향 333.3K VMS 단선 긴급 복구",
+      "device": "VMS",
+      "detail": "노션 점검일지 시간 기록",
+      "route": "중부선",
+      "minutes": 168,
+      "recordId": "notion-fault-2026-12-02-0950"
+    },
+    {
+      "source": "notion",
+      "kind": "fault",
+      "date": "2026-12-07",
+      "start": "10:05",
+      "end": "10:20",
+      "place": "서울경기본부",
+      "title": "서울경기본부 노조사무실 FAX 고장수리",
+      "device": "FAX",
+      "detail": "노션 점검일지 시간 기록",
+      "route": "",
+      "minutes": 15,
+      "recordId": "notion-fault-2026-12-07-1005"
+    },
+    {
+      "source": "notion",
+      "kind": "fault",
+      "date": "2026-12-07",
+      "start": "10:30",
+      "end": "10:50",
+      "place": "하남영업소",
+      "title": "하남영업소 방범CCTV 운영PC 고장수리",
+      "device": "방범CCTV 운영PC",
+      "detail": "노션 점검일지 시간 기록",
+      "route": "",
+      "minutes": 20,
+      "recordId": "notion-fault-2026-12-07-1030"
+    },
+    {
+      "source": "notion",
+      "kind": "fault",
+      "date": "2026-12-07",
+      "start": "11:05",
+      "end": "11:25",
+      "place": "곤지암영업소",
+      "title": "곤지암영업소 정면우측 스피드돔 방범CCTV 고장수리",
+      "device": "방범CCTV",
+      "detail": "노션 점검일지 시간 기록",
+      "route": "",
+      "minutes": 20,
+      "recordId": "notion-fault-2026-12-07-1105"
+    },
+    {
+      "source": "notion",
+      "kind": "fault",
+      "date": "2026-12-08",
+      "start": "13:00",
+      "end": "",
+      "place": "이천",
+      "title": "이천 광케이블 단선사고 긴급복구 지원",
+      "device": "광케이블",
+      "detail": "노션 점검일지 기록: 종료 다음 날 02:48",
+      "route": "",
+      "minutes": 828,
+      "recordId": "notion-fault-2026-12-08-1300"
+    },
+    {
+      "source": "notion",
+      "kind": "fault",
+      "date": "2026-12-09",
+      "start": "10:52",
+      "end": "11:56",
+      "place": "서울경기본부",
+      "title": "서울경기본부 정보시스템실 전산실 일반전화 2회선 증설 고장수리",
+      "device": "일반전화",
+      "detail": "노션 점검일지 시간 기록",
+      "route": "",
+      "minutes": 64,
+      "recordId": "notion-fault-2026-12-09-1052"
+    },
+    {
+      "source": "notion",
+      "kind": "fault",
+      "date": "2026-12-24",
+      "start": "09:41",
+      "end": "11:32",
+      "place": "하번천",
+      "title": "중부선 352.8k 하번천 CCTV 단선사고 임시복구",
+      "device": "CCTV",
+      "detail": "노션 점검일지 시간 기록",
+      "route": "중부선",
+      "minutes": 111,
+      "recordId": "notion-fault-2026-12-24-0941"
+    }
+  ]
+}
